@@ -6,7 +6,7 @@
 spawn-at-startup "noctalia"
 spawn-sh-at-startup "input-remapper-control --command autoload"
 
-prefer-no-csd
+// prefer-no-csd
 
 // https://niri-wm.github.io/niri/Configuration:-Input
 input {
@@ -49,6 +49,11 @@ input {
     }
 }
 
+cursor {
+    xcursor-theme "Qogir-manjaro-white-cursors"
+    xcursor-size 22
+}
+
 // https://niri-wm.github.io/niri/Configuration:-Layout
 layout {
     gaps 8 // logical pixels
@@ -62,9 +67,11 @@ layout {
         proportion 1.0
     }
     preset-window-heights { // toggle with Mod+Alt+R
+        proportion 0.25
         proportion 0.33333
         proportion 0.5
         proportion 0.66667
+        proportion 0.75
         proportion 1.0
     }
     tab-indicator {
@@ -84,7 +91,7 @@ layout {
     shadow {
         on
         softness 0
-        spread 2
+        spread 1
         offset x=0 y=0
     }
 }
